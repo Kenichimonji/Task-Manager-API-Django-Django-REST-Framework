@@ -2,8 +2,7 @@
 
 API REST construida con **Django** y **Django REST Framework**, con
 autenticación **JWT** (`djangorestframework-simplejwt`) y aislamiento de
-datos por usuario a nivel de permisos. Proyecto de portafolio para
-demostrar dominio de Django además de FastAPI.
+datos por usuario a nivel de permisos.
 
 ## Arquitectura
 
